@@ -1,0 +1,11 @@
+openai
+fastapi
+uvicorn
+python-dotenv
+aiohttp
+beautifulsoup4
+lxml
+loguru
+pydantic
+streamlit
+requests
